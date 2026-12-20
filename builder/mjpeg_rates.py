@@ -38,7 +38,7 @@ def build_production_rates(release):
     helper.extend(bytes.fromhex('90 d8 8d 74 00 02'))
     helper.extend(return_addr.to_bytes(2, 'big'))
     new_n = n + len(helper)
-    if new_n + 52 > len(release) or any(release[52+n:52+new_n]):
+    if new_n + 52 > len(release) or any(v != 0xff for v in release[52+n:52+new_n]):
         raise ValueError('Insufficient EEPROM space for timing helper')
     image = bytearray(release)
     # Replace the final zero store with a jump to the helper. The high byte
