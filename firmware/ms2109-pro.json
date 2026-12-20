@@ -1,9 +1,9 @@
 {
-  "output_sha256": "7a8379955877f550f2a9048e86afd3bd6bb0d5b7c265197ffc55401e9442c33a",
+  "output_sha256": "4d66a88099eb6dbbe45e3b9121b00a34527a08a2e7131fa398908d7722e6f0c7",
   "base_eeprom_sha256": "73201cd1a43864a2a32a3162b7ee453470bac649edd226ab683c2ba422e005dd",
   "mask_rom_sha256": "b383ef31fca43ebc58a22be8e342d9a1e33ec1cc15afce02921910b0ca358bc8",
   "eeprom_bytes": 2048,
-  "overlay_bytes": 1939,
+  "overlay_bytes": 1989,
   "entry_address": "0xcc00",
   "qualified_baseline_sha256": "73201cd1a43864a2a32a3162b7ee453470bac649edd226ab683c2ba422e005dd",
   "startup_procamp": {
@@ -13,7 +13,7 @@
     "saturation": 146
   },
   "source_renderer": "direct display-native RGB patches",
-  "qualification": "Cold-boot EEPROM, startup controls, source EDID, USB descriptors and native-patch raw YUY2 validated 2026-10-12",
+  "qualification": "Inherited baseline cold-boot validated 2026-10-12; production rates await hardware validation",
   "edid": "unmodified mask-ROM EDID; deep-color restriction removed; no sRGB edit",
   "edid_sha256": "502ed39a4eb936d007df71a7087ae2ebe0dea6c47c71abc1eb8dada271b69ac5",
   "uvc_controls": "stock mask-ROM descriptor and request handling",
@@ -24,399 +24,314 @@
   "cold_restart_descriptor": {
     "fps_approx": [
       30,
-      30,
+      29.97,
       25,
-      20,
-      10
+      24,
+      23.976
     ],
     "default_interval_100ns": 333333,
-    "qualification": "Cold-boot descriptor readback validated 2026-10-12"
+    "qualification": "Production rates await cold-boot validation"
   },
   "video_name": "MS2109-Pro",
   "audio_name": "MS2109-Pro",
   "mjpeg_1080p_intervals_100ns": [
     333333,
-    333333,
+    333667,
     400000,
-    500000,
-    1000000
+    416667,
+    417083
   ],
-  "predecessor_sha256": "64d761a92fdfc140222a6d24e316eb212ce17fa1ec43c33517011b2d7527a769",
+  "predecessor_sha256": "7a8379955877f550f2a9048e86afd3bd6bb0d5b7c265197ffc55401e9442c33a",
   "changes_from_predecessor": [
     {
-      "offset": 1913,
-      "before": 192,
-      "after": 34
+      "offset": 3,
+      "before": 147,
+      "after": 197
     },
     {
-      "offset": 1914,
-      "before": 224,
-      "after": 0
-    },
-    {
-      "offset": 1915,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1916,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1917,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1918,
-      "before": 130,
-      "after": 0
-    },
-    {
-      "offset": 1919,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1920,
-      "before": 131,
-      "after": 0
-    },
-    {
-      "offset": 1921,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1922,
-      "before": 3,
-      "after": 0
-    },
-    {
-      "offset": 1923,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1924,
-      "before": 4,
-      "after": 0
-    },
-    {
-      "offset": 1925,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1926,
-      "before": 5,
-      "after": 0
-    },
-    {
-      "offset": 1927,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1928,
-      "before": 6,
-      "after": 0
-    },
-    {
-      "offset": 1929,
-      "before": 192,
-      "after": 0
-    },
-    {
-      "offset": 1930,
-      "before": 7,
-      "after": 0
-    },
-    {
-      "offset": 1931,
-      "before": 83,
-      "after": 0
-    },
-    {
-      "offset": 1932,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1933,
-      "before": 231,
-      "after": 0
-    },
-    {
-      "offset": 1934,
-      "before": 117,
-      "after": 0
-    },
-    {
-      "offset": 1935,
-      "before": 4,
-      "after": 0
-    },
-    {
-      "offset": 1936,
-      "before": 1,
-      "after": 0
-    },
-    {
-      "offset": 1937,
-      "before": 117,
-      "after": 0
-    },
-    {
-      "offset": 1938,
-      "before": 5,
-      "after": 0
-    },
-    {
-      "offset": 1939,
-      "before": 1,
-      "after": 0
-    },
-    {
-      "offset": 1940,
-      "before": 127,
-      "after": 0
-    },
-    {
-      "offset": 1941,
-      "before": 25,
-      "after": 0
-    },
-    {
-      "offset": 1942,
-      "before": 126,
-      "after": 0
-    },
-    {
-      "offset": 1943,
-      "before": 248,
-      "after": 0
-    },
-    {
-      "offset": 1944,
-      "before": 18,
-      "after": 0
-    },
-    {
-      "offset": 1945,
-      "before": 112,
-      "after": 0
-    },
-    {
-      "offset": 1946,
-      "before": 24,
-      "after": 0
-    },
-    {
-      "offset": 1947,
-      "before": 144,
-      "after": 0
-    },
-    {
-      "offset": 1948,
-      "before": 251,
-      "after": 0
-    },
-    {
-      "offset": 1949,
-      "before": 162,
-      "after": 0
-    },
-    {
-      "offset": 1950,
+      "offset": 520,
       "before": 116,
-      "after": 0
+      "after": 2
     },
     {
-      "offset": 1951,
-      "before": 129,
-      "after": 0
+      "offset": 521,
+      "before": 0,
+      "after": 211
     },
     {
-      "offset": 1952,
+      "offset": 522,
       "before": 240,
-      "after": 0
+      "after": 147
     },
     {
-      "offset": 1953,
-      "before": 144,
-      "after": 0
+      "offset": 1987,
+      "before": 22,
+      "after": 144
     },
     {
-      "offset": 1954,
-      "before": 251,
-      "after": 0
+      "offset": 1988,
+      "before": 152,
+      "after": 216
     },
     {
-      "offset": 1955,
+      "offset": 1989,
+      "before": 223,
+      "after": 142
+    },
+    {
+      "offset": 1990,
+      "before": 190,
+      "after": 116
+    },
+    {
+      "offset": 1991,
+      "before": 255,
+      "after": 99
+    },
+    {
+      "offset": 1992,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 1993,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 1994,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 1995,
+      "before": 255,
+      "after": 23
+    },
+    {
+      "offset": 1996,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 1997,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 1998,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 1999,
+      "before": 255,
+      "after": 5
+    },
+    {
+      "offset": 2000,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2001,
+      "before": 255,
+      "after": 144
+    },
+    {
+      "offset": 2002,
+      "before": 255,
+      "after": 216
+    },
+    {
+      "offset": 2003,
+      "before": 255,
+      "after": 150
+    },
+    {
+      "offset": 2004,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2005,
+      "before": 255,
+      "after": 155
+    },
+    {
+      "offset": 2006,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2007,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 2008,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2009,
+      "before": 255,
+      "after": 91
+    },
+    {
+      "offset": 2010,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2011,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 2012,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2013,
+      "before": 255,
+      "after": 6
+    },
+    {
+      "offset": 2014,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2015,
+      "before": 255,
+      "after": 144
+    },
+    {
+      "offset": 2016,
+      "before": 255,
+      "after": 216
+    },
+    {
+      "offset": 2017,
+      "before": 255,
+      "after": 154
+    },
+    {
+      "offset": 2018,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2019,
+      "before": 255,
+      "after": 59
+    },
+    {
+      "offset": 2020,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2021,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 2022,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2023,
+      "before": 255,
+      "after": 93
+    },
+    {
+      "offset": 2024,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2025,
+      "before": 255,
+      "after": 163
+    },
+    {
+      "offset": 2026,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2027,
+      "before": 255,
+      "after": 6
+    },
+    {
+      "offset": 2028,
+      "before": 255,
+      "after": 240
+    },
+    {
+      "offset": 2029,
+      "before": 255,
+      "after": 144
+    },
+    {
+      "offset": 2030,
+      "before": 255,
+      "after": 216
+    },
+    {
+      "offset": 2031,
+      "before": 255,
+      "after": 141
+    },
+    {
+      "offset": 2032,
+      "before": 255,
+      "after": 116
+    },
+    {
+      "offset": 2033,
       "before": 255,
       "after": 0
     },
     {
-      "offset": 1956,
-      "before": 116,
-      "after": 0
+      "offset": 2034,
+      "before": 255,
+      "after": 2
     },
     {
-      "offset": 1957,
-      "before": 189,
-      "after": 0
+      "offset": 2035,
+      "before": 255,
+      "after": 205
     },
     {
-      "offset": 1958,
-      "before": 240,
-      "after": 0
+      "offset": 2036,
+      "before": 255,
+      "after": 219
     },
     {
-      "offset": 1959,
-      "before": 125,
-      "after": 0
+      "offset": 2037,
+      "before": 255,
+      "after": 22
     },
     {
-      "offset": 1960,
-      "before": 1,
-      "after": 0
+      "offset": 2038,
+      "before": 255,
+      "after": 202
     },
     {
-      "offset": 1961,
-      "before": 127,
-      "after": 0
+      "offset": 2039,
+      "before": 255,
+      "after": 252
     },
     {
-      "offset": 1962,
-      "before": 25,
-      "after": 0
-    },
-    {
-      "offset": 1963,
-      "before": 126,
-      "after": 0
-    },
-    {
-      "offset": 1964,
-      "before": 248,
-      "after": 0
-    },
-    {
-      "offset": 1965,
-      "before": 18,
-      "after": 0
-    },
-    {
-      "offset": 1967,
-      "before": 14,
-      "after": 0
-    },
-    {
-      "offset": 1968,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1969,
-      "before": 7,
-      "after": 0
-    },
-    {
-      "offset": 1970,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1971,
-      "before": 6,
-      "after": 0
-    },
-    {
-      "offset": 1972,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1973,
-      "before": 5,
-      "after": 0
-    },
-    {
-      "offset": 1974,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1975,
-      "before": 4,
-      "after": 0
-    },
-    {
-      "offset": 1976,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1977,
-      "before": 3,
-      "after": 0
-    },
-    {
-      "offset": 1978,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1979,
-      "before": 131,
-      "after": 0
-    },
-    {
-      "offset": 1980,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1981,
-      "before": 130,
-      "after": 0
-    },
-    {
-      "offset": 1982,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1983,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1984,
-      "before": 208,
-      "after": 0
-    },
-    {
-      "offset": 1985,
-      "before": 224,
-      "after": 0
-    },
-    {
-      "offset": 1986,
-      "before": 34,
-      "after": 0
-    },
-    {
-      "offset": 1989,
-      "before": 4,
-      "after": 223
-    },
-    {
-      "offset": 1990,
-      "before": 122,
-      "after": 190
+      "offset": 2040,
+      "before": 255,
+      "after": 58
     }
   ]
 }

@@ -15,13 +15,13 @@ class ReleaseBuildTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(image).hexdigest(), EXPECTED_SHA256)
         self.assertEqual(len(image), 2048)
         self.assertLessEqual(validate(image), 1996)
-        self.assertEqual(len(overlay), 1939)
+        self.assertEqual(len(overlay), 1989)
 
     def test_release_manifest_records_cold_start_mode_table(self):
         manifest = json.loads((ROOT / "firmware/ms2109-pro.json").read_text())
         self.assertEqual(manifest["uvc_controls"], "stock mask-ROM descriptor and request handling")
         self.assertEqual(manifest["usb_header_names"], {"video": "MS2109-Pro", "audio": "MS2109-Pro"})
-        self.assertEqual(manifest["cold_restart_descriptor"]["fps_approx"], [30, 30, 25, 20, 10])
+        self.assertEqual(manifest["cold_restart_descriptor"]["fps_approx"], [30, 29.97, 25, 24, 23.976])
         self.assertEqual(manifest["cold_restart_descriptor"]["default_interval_100ns"], 333333)
 
 

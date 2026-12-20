@@ -4,11 +4,11 @@ Firmware for the MS2109 HDMI-to-USB capture device, exposed as a standard UVC ca
 
 ## Current release
 
-The 2026-10-12 release uses **B−17/C148/H0/S146** at startup and retains the original mask-ROM EDID, including deep-color capabilities. It passed cold-boot EEPROM readback, startup-control, source-EDID, USB-descriptor and native-patch raw YUY2 validation on the tested device.
+The release uses **B−17/C148/H0/S146** at startup and retains the original mask-ROM EDID, including deep-color capabilities. The October 12 baseline passed cold-boot EEPROM readback, startup-control, source-EDID, USB-descriptor and native-patch raw YUY2 validation on the tested device. The new MJPEG rates await hardware validation.
 
 | Original behavior | Firmware change | Tested result |
 | --- | --- | --- |
-| The 1080p MJPEG descriptor offered 60 fps. | Replaces that interval with a duplicate 30 fps entry. | 30, 25, 20 and 10 fps advertised; default 30 fps. |
+| The 1080p MJPEG descriptor offered 60 fps, then duplicate 30 fps entries. | Writes five distinct production rates. | 30, 29.97, 25, 24 and 23.976 fps advertised, with 30 fps as default. |
 | High-speed video descriptors declared BT.601; measured output matched BT.709. | Declares BT.709 primaries, transfer and matrix for YUY2/MJPEG. | Hosts that apply the descriptor can select the measured matrix. Range still requires host configuration. |
 | Neutral procamp produced a limited channel span. | Loads the native-patch calibrated startup values below. | Raw Y/Cb/Cr each span 1–254 with sub-code straight-line RMS. |
 | The tested source's audio channel order did not match USB left/right. | Retains the qualified stereo routing fix and 48 kHz audio declaration. | Source left routes to USB left and right to USB right; a measured one-sample offset remains unresolved. |
