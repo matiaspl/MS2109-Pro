@@ -8,7 +8,7 @@ The release uses **B−17/C148/H0/S146** at startup and retains the original mas
 
 | Original behavior | Firmware change | Tested result |
 | --- | --- | --- |
-| The 1080p MJPEG descriptor offered 60 fps, then duplicate 30 fps entries. | Writes five distinct production rates. | 30, 29.97, 25, 24 and 23.976 fps advertised, with 30 fps as default. |
+| The 1080p MJPEG descriptor offered 60 fps, then duplicate 30 fps entries. | Sets five distinct intervals: 30, 29.97, 25, 24 and 23.976 fps, with 30 fps as default. | Cold-boot enumeration and capture cadence on the new build are not yet verified. |
 | High-speed video descriptors declared BT.601; measured output matched BT.709. | Declares BT.709 primaries, transfer and matrix for YUY2/MJPEG. | Hosts that apply the descriptor can select the measured matrix. Range still requires host configuration. |
 | Neutral procamp produced a limited channel span. | Loads the native-patch calibrated startup values below. | Raw Y/Cb/Cr each span 1–254 with sub-code straight-line RMS. |
 | The tested source's audio channel order did not match USB left/right. | Retains the qualified stereo routing fix and 48 kHz audio declaration. | Source left routes to USB left and right to USB right; a measured one-sample offset remains unresolved. |
@@ -22,7 +22,7 @@ The release uses **B−17/C148/H0/S146** at startup and retains the original mas
 4. Configure the downstream path for **BT.709 full range** where available.
 5. Check bars or native gradients with scopes before recording.
 
-YUY2 is uncompressed 4:2:2; MJPEG is compressed JPEG video. MJPEG decoders can use their own matrix and range assumptions despite the UVC descriptor. At 1080p MJPEG, applications can list 30 fps twice because the fixed-size descriptor retains a duplicate interval. Other modes remain as inherited from the device.
+YUY2 is uncompressed 4:2:2; MJPEG is compressed JPEG video. MJPEG decoders can use their own matrix and range assumptions despite the UVC descriptor. The five-rate change applies only to 1080p MJPEG. Other modes are unchanged.
 
 ## Picture controls
 
@@ -62,7 +62,7 @@ Audio is advertised as stereo, 16-bit, 48 kHz. Channel routing was qualified wit
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
-| [EEPROM image](firmware/ms2109-pro.bin) | 2,048 bytes | `7a8379955877f550f2a9048e86afd3bd6bb0d5b7c265197ffc55401e9442c33a` |
+| [EEPROM image](firmware/ms2109-pro.bin) | 2,048 bytes | `4d66a88099eb6dbbe45e3b9121b00a34527a08a2e7131fa398908d7722e6f0c7` |
 
 Use the image only with a matched MS2109 device. Save and verify a full live EEPROM backup before programming. Disconnect/reconnect USB after a verified write to load the new firmware.
 
@@ -74,6 +74,6 @@ shasum -a 256 /tmp/ms2109-pro-rebuilt.bin
 cmp firmware/ms2109-pro.bin /tmp/ms2109-pro-rebuilt.bin
 ```
 
-It refuses existing output paths, verifies the pinned qualified baseline, applies guarded same-length startup changes, retires the 8-bit EDID callback in place, and validates capacity, checksums and the final hash. The overlay uses 1,939 of 1,996 available bytes. Exact release changes are in [the manifest](firmware/ms2109-pro.json).
+It refuses existing output paths, verifies the pinned qualified baseline, applies guarded same-length startup changes, retires the 8-bit EDID callback in place, and validates capacity, checksums and the final hash. The overlay, including the appended MJPEG frame-interval helper, uses 1,989 of 1,996 available bytes. Exact release changes are in [the manifest](firmware/ms2109-pro.json).
 
 Experimental metadata, procamp and capture tools are maintained on [the experiments branch](https://github.com/matiaspl/MS2109-Pro/tree/experiments/development/metadata-qualification). They use reversible live qualification and offline candidate preparation; they are not additional release fixes.
