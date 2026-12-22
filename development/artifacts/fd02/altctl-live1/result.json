@@ -1,0 +1,94 @@
+{
+  "transport": {
+    "slots": 240000,
+    "headers": 239998,
+    "usb_errors": 0,
+    "scr_backsteps": 0,
+    "scr_wraps": 0,
+    "eof": 898,
+    "callbacks": 898,
+    "audio_packets": 30176,
+    "words": 2896860,
+    "pulses": 15
+  },
+  "audio_histogram": {
+    "errors": 0,
+    "0": 1,
+    "184": 1,
+    "188": 1238,
+    "190": 30,
+    "192": 27634,
+    "194": 34,
+    "196": 1235,
+    "204": 1,
+    "248": 1,
+    "256": 1
+  },
+  "counter_invalid": {
+    "-1": 1
+  },
+  "readable": 896,
+  "counter_steps": {
+    "2": 895
+  },
+  "pts_wraps": 0,
+  "pts_seconds": 29.835010770833332,
+  "pts_fps": 29.998313286179567,
+  "pts_error_ppm": -56.22379401448718,
+  "pts_delta_range": [
+    1595984,
+    1602016
+  ],
+  "pts_outliers": 0,
+  "packet_fps": 29.99782138727355,
+  "pulse_spacing_samples": {
+    "96000": 13,
+    "96048": 1
+  },
+  "pulse_spacing_source": {
+    "2": 14
+  },
+  "pulse_periods": 14,
+  "sample_rate_between_pulses": 48001.71428571428,
+  "video_host_lag_ms": [
+    116.21399999421556,
+    118.77216666471213,
+    125.57533332437743
+  ],
+  "audio_host_lag_ms": [
+    17.242000001715496,
+    17.47099999920465,
+    33.48100000584964
+  ],
+  "audio_vs_usb_ppm": 0.0,
+  "video_vs_usb_ppm": -16.366291045510906,
+  "relative_usb_fit_ms": 0.45825614927430536,
+  "video_source_vs_usb_ppm": -71.066608573922,
+  "audio_source_vs_usb_ppm": -49.998333333189926,
+  "common_span_s": 28,
+  "audio_clock_ppm": 50.00000019208528,
+  "video_clock_ppm": 54.68336624833106,
+  "audio_minus_video_ppm": -4.683366056245781,
+  "fitted_drift_ms": -0.13113424957488187,
+  "comparison_window_s": 9.333333333333334,
+  "window_mean_shift_ms": -0.020979990949854255,
+  "window_median_shift_ms": -0.020156221580691636,
+  "minutes_relative_to_first": [],
+  "free_running_model_fps": 30.004688232536335,
+  "video_frames_per_usb_second": 29.99786800174268,
+  "stereo_frames_per_usb_second": 48000.0,
+  "stereo_frames_per_video_frame": 1600.1137146550386,
+  "source_seconds_per_usb_second_audio": 0.9999500016666668,
+  "source_seconds_per_usb_second_gray": 0.9999289333914261,
+  "predicted_output_frame_gain": -0.01885747578136014,
+  "video_frames_per_audio_marker_second": 29.999367920139736,
+  "video_frames_per_gray_second": 29.999999999999897,
+  "pts_events": [],
+  "segments": [
+    {
+      "frames": 896,
+      "fps": 29.998313286179567,
+      "usb_fps": 29.99782138727355
+    }
+  ]
+}

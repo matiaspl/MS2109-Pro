@@ -1,0 +1,10 @@
+{
+  "description": "MS2109 2 KiB EEPROM overlay; built-in mask ROM is external",
+  "eeprom_size": 2048,
+  "magic": "a55a",
+  "hook_flags": "15",
+  "implemented_hook_mask": "15",
+  "config": "10",
+  "bytes_06_through_2f": "ff ff ff ff ff ff 20 07 22 04 0a 75 73 62 20 76 69 64 65 6f ff ff ff ff ff ff 0a 75 73 62 20 76 69 64 65 6f ff ff ff ff ff ff",
+  "fill_byte": "ff"
+}
